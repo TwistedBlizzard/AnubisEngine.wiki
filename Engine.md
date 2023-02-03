@@ -19,7 +19,7 @@ Returns [m_running](Engine#bool-m_running).
 ## Member Variables
 ### `bool m_running`
 ### `InputPtr m_input`
-A `shared_ptr to [Input](Input) used for accessing hardware inputs from a [gamepad](Gamepad), [keyboard](Keyboard) or [mouse](Mouse). 
+A `shared_ptr` to [Input](Input) used for accessing hardware inputs from a [gamepad](Gamepad), [keyboard](Keyboard) or [mouse](Mouse). 
 ### `InputMapPtr m_inputMap`
 ### `TimingPtr m_timing`
 ### `RendererPtr m_renderer`
