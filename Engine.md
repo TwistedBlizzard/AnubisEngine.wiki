@@ -7,7 +7,7 @@ The Engine's job is to instantiate and update all the [Modules](Module). To inst
 ### `Engine(SDL_Window* window)`
 ### `void Update()`
 ### `bool Running()`
-Returns m_running
+Returns [m_running](Engine#bool-m_running).
 ## Private Virtual Methods
 ### `void InitTiming()`
 ### `void InitRenderer()`
