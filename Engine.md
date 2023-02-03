@@ -1,0 +1,28 @@
+The Engine's job is to instantiate and update all the [Modules](Module). To instantiate the Engine, only a pointer to SDL_Window is required.
+
+## Public Virtual Methods
+### `~Engine()`
+### `void Init()`
+## Public Non-virtual Methods
+### `Engine(SDL_Window* window)`
+### `void Update()`
+### `bool Running()`
+Returns m_running
+## Private Virtual Methods
+### `void InitTiming()`
+### `void InitRenderer()`
+### `void InitEventManager()`
+### `void InitInputManager()`
+### `void InitObjectManager()`
+### `void InitTextureManager()`
+## Member Variables
+### `bool m_running`
+### `InputPtr m_input`
+[InputPtr](InputPtr) used for accessing hardware inputs from a [gamepad](Gamepad), [keyboard](Keyboard) or [mouse](Mouse). 
+### `InputMapPtr m_inputMap`
+### `TimingPtr m_timing`
+### `RendererPtr m_renderer`
+### `EventManagerPtr m_eventManager`
+### `InputManagerPtr m_inputManager`
+### `ObjectManagerPtr m_objectManager`
+### `TextureManagerPtr m_textureManager`
