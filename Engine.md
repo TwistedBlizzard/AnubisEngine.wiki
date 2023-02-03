@@ -3,7 +3,7 @@ The Engine's job is to instantiate and update all the [Modules](Module). To inst
 ## Public Virtual Methods
 ### `~Engine()`
 ### `void Init()`
-Calls `SDL_Init(SDL_INIT_EVERYTHING)` followed by, in order, InitTiming, InitRenderer, InitInputManager, InitEventManager, InitTextureManager, InitObjectManager. [m_running](Engine#bool-m_running) is then set to `true`.
+Calls `SDL_Init(SDL_INIT_EVERYTHING)` followed by, in order, [InitTiming](Engine#void-inittiming), [InitRenderer](Engine#void-initrenderer), [InitInputManager](Engine#initinputmanager), [InitEventManager](Engine#initeventmanager), [InitTextureManager](Engine#inittexturemanager), [InitObjectManager](Engine#initobjectmanager). [m_running](Engine#bool-m_running) is then set to `true`.
 ## Public Non-virtual Methods
 ### `Engine(SDL_Window* window)`
 ### `void Update()`
