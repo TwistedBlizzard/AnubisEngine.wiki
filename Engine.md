@@ -17,7 +17,8 @@ Returns [m_running](Engine#bool-m_running).
 ### `void InitInputManager()`
 ### `void InitObjectManager()`
 ### `void InitTextureManager()`
-## Member Variables
+## Protected Member Variables
+### `SDL_Window m_window`
 ### `bool m_running`
 A boolean that tracks the running state of the engine. It can be set to false to stop the game loop.
 ### `InputPtr m_input`
