@@ -2,8 +2,9 @@ The Engine's job is to instantiate and update all the [Modules](Module). To inst
 
 ## Public Virtual Methods
 ### `~Engine()`
+This is the destructor for Engine. It resets the 
 ### `void Init()`
-Calls `SDL_Init(SDL_INIT_EVERYTHING)` followed by, in order, [InitTiming](Engine#void-inittiming), [InitRenderer](Engine#void-initrenderer), [InitInputManager](Engine#void-initinputmanager), [InitEventManager](Engine#void-initeventmanager), [InitTextureManager](Engine#void-inittexturemanager), [InitObjectManager](Engine#void-initobjectmanager). [m_running](Engine#bool-m_running) is then set to `true`.
+Calls `SDL_Init(SDL_INIT_EVERYTHING)` then the following methods in this order: [InitTiming](Engine#void-inittiming), [InitRenderer](Engine#void-initrenderer), [InitInputManager](Engine#void-initinputmanager), [InitEventManager](Engine#void-initeventmanager), [InitTextureManager](Engine#void-inittexturemanager), [InitObjectManager](Engine#void-initobjectmanager). [m_running](Engine#bool-m_running) is then set to `true`.
 ## Public Non-virtual Methods
 ### `Engine(SDL_Window* window)`
 ### `void Update()`
@@ -18,6 +19,7 @@ Returns [m_running](Engine#bool-m_running).
 ### `void InitTextureManager()`
 ## Member Variables
 ### `bool m_running`
+A boolean that tracks the running state of the engine. It can be set to false to stop the game loop.
 ### `InputPtr m_input`
 A `shared_ptr` to [Input](Input) used for accessing hardware inputs from a [gamepad](Gamepad), [keyboard](Keyboard) or [mouse](Mouse). 
 ### `InputMapPtr m_inputMap`
