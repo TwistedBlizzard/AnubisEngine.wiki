@@ -10,7 +10,7 @@ Calls `SDL_Init(SDL_INIT_EVERYTHING)` then the following methods in this order: 
 ### `void Update()`
 ### `bool Running()`
 Returns [m_running](Engine#bool-m_running).
-## Private Virtual Methods
+## Protected Virtual Methods
 ### `void InitTiming()`
 ### `void InitRenderer()`
 ### `void InitEventManager()`
