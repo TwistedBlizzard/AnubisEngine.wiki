@@ -2,7 +2,7 @@ The Engine's job is to instantiate and update all the [Modules](Module). To inst
 
 ## Public Virtual Methods
 ### `~Engine()`
-This is the destructor for Engine. It resets the 
+This is the destructor for Engine. It resets m_objectManager, m_textureManager, m_renderer and m_timing in that order and then calls `SDL_Quit()`
 ### `void Init()`
 Calls `SDL_Init(SDL_INIT_EVERYTHING)` then the following methods in this order: [InitTiming](Engine#void-inittiming), [InitRenderer](Engine#void-initrenderer), [InitInputManager](Engine#void-initinputmanager), [InitEventManager](Engine#void-initeventmanager), [InitTextureManager](Engine#void-inittexturemanager), [InitObjectManager](Engine#void-initobjectmanager). [m_running](Engine#bool-m_running) is then set to `true`.
 ## Public Non-virtual Methods
