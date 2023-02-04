@@ -1,1 +1,1 @@
-Gamepad input is handled by [InputManager](InputManager). Analogue inputs for the first gamepad detected are accessible through [Input](input) and a button map can be set through the [InputMap](InputMap#ButtonMap-buttons).
+Gamepad input is handled by [InputManager](InputManager). Analogue inputs for the first gamepad detected are accessible through [Input](input) and a button map can be set through the [InputMap](InputMap#buttonmap-buttons).
